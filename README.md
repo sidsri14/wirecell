@@ -13,6 +13,10 @@ PASS  hard   4/4 seated  score 100.0  steps  28/160  damage 0
 PASSED: 3 of 3 shifts. An agent passes only when every shift does.
 ```
 
+## Demo video (49 s)
+
+**▶ [demo/wirecell-demo.mp4](demo/wirecell-demo.mp4)** — rendered by `demo/make_demo.py` from a real hard-shift tool trace (seed 2) of `agents/good.py`: the gripper dial, camera roll vs slot key ± tolerance, a sticky jam + slip, then retract → re-read → rotate → retry → seated; followed by the good/lazy/cheater/blind results table and the anti-cheat design.
+
 ## Quickstart
 
 ```bash
