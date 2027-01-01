@@ -93,6 +93,13 @@ for case in report.test_cases:
 
 `simulate()` also accepts any agent object the kit accepts (it wraps it with `wrap_agent`). Agent files run in a **separate process** (`wirecell/worker.py`): stdout is reserved for JSON replies, prints go to stderr, and the world passes them only messages/tools — never the salt or world state.
 
+A runnable version of this Future AGI evaluation is in **`demo/alk_eval.py`**:
+
+```bash
+python demo/alk_eval.py agents/good.py    # ALK simulate(): 3/3 shifts PASS, exit 0
+python demo/alk_eval.py agents/lazy.py    # 0/3 shifts FAIL, exit 1
+```
+
 ## Bring your own agent
 
 An agent is any Python file with a class `Agent` (or `file.py:ClassName`) exposing one method:
